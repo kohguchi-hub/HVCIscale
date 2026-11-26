@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>垂直・水平的集団主義・個人主義テスト</title>
+
+<style>
+
+body{
+    font-family:"Yu Gothic","Meiryo",sans-serif;
+    background:#f5f7fa;
+    margin:0;
+    padding:15px;
+    color:#333;
+}
+
+.card{
+    background:white;
+    max-width:1000px;
+    margin:auto;
+    padding:30px;
+    border-radius:16px;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:10px;
+    font-size:48px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#888;
+    font-size:16px;
+    margin-bottom:40px;
+}
+
+.instruction{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.question{
+    border-bottom:1px solid #eeeeee;
+    padding-bottom:25px;
+    margin-bottom:25px;
+}
+
+.question p{
+    font-size:20px;
+    font-weight:bold;
+    line-height:1.8;
+}
+
+.question label{
+    display:block;
+    margin:14px 0;
+    font-size:18px;
+}
+
+button{
+    width:100%;
+    padding:18px;
+    font-size:20px;
+    font-weight:bold;
+    color:white;
+    border:none;
+    border-radius:10px;
+    background:#1976d2;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1565c0;
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:32px;
+    }
+
+    .instruction{
+        font-size:16px;
+    }
+
+    .question p{
+        font-size:18px;
+    }
+
+    .question label{
+        font-size:17px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1 class="main-title">
+垂直・水平的<br>
+集団主義/<br>
+個人主義テスト
+</h1>
+
+<div class="subtitle">
+Individualism–Collectivism Profile
+</div>
+
+<div class="instruction">
+
+以下の各項目について、現在のあなたにどの程度あてはまるかを
+7段階で評価してください。最も近いと思う点数を1つ選んでください。
+
+</div>
+
+<form>
+
+<div class="question">
+
+<p>
+Q1. 大抵、仲間の利益のためになら自分の利益を犠牲にする。
+</p>
+<label><input type="radio" name="q1" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q1" value="6"> 6</label>
+<label><input type="radio" name="q1" value="5"> 5</label>
+<label><input type="radio" name="q1" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q1" value="3"> 3</label>
+<label><input type="radio" name="q1" value="2"> 2</label>
+<label><input type="radio" name="q1" value="1"> 1 まったくあてはまらない</label></div>
+
+<div class="question">
+
+<p>
+Q2. 自分にとっての楽しみとは、他人と共に時を過ごすことである。
+</p>
+<label><input type="radio" name="q2" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q2" value="6"> 6</label>
+<label><input type="radio" name="q2" value="5"> 5</label>
+<label><input type="radio" name="q2" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q2" value="3"> 3</label>
+<label><input type="radio" name="q2" value="2"> 2</label>
+<label><input type="radio" name="q2" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>
+Q3. 普段、自分のしたいことをする。
+</p>
+<label><input type="radio" name="q3" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q3" value="6"> 6</label>
+<label><input type="radio" name="q3" value="5"> 5</label>
+<label><input type="radio" name="q3" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q3" value="3"> 3</label>
+<label><input type="radio" name="q3" value="2"> 2</label>
+<label><input type="radio" name="q3" value="1"> 1 まったくあてはまらない</label></div>
+
+<div class="question">
+<p>
+Q4. 他人よりうまく自分の仕事をやることが重要である。
+</p>
+<label><input type="radio" name="q4" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q4" value="6"> 6</label>
+<label><input type="radio" name="q4" value="5"> 5</label>
+<label><input type="radio" name="q4" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q4" value="3"> 3</label>
+<label><input type="radio" name="q4" value="2"> 2</label>
+<label><input type="radio" name="q4" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>Q5. 家族が喜ぶことなら、やりたくなくてもする。</p>
+<label><input type="radio" name="q5" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q5" value="6"> 6</label>
+<label><input type="radio" name="q5" value="5"> 5</label>
+<label><input type="radio" name="q5" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q5" value="3"> 3</label>
+<label><input type="radio" name="q5" value="2"> 2</label>
+<label><input type="radio" name="q5" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>Q6. もし同僚が賞をもらったら、自分も誇りに思う。</p>
+<label><input type="radio" name="q6" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q6" value="6"> 6</label>
+<label><input type="radio" name="q6" value="5"> 5</label>
+<label><input type="radio" name="q6" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q6" value="3"> 3</label>
+<label><input type="radio" name="q6" value="2"> 2</label>
+<label><input type="radio" name="q6" value="1"> 1 まったくあてはまらない</label></div>
+
+<div class="question">
+<p>Q7. 自分は独特な人間である。</p>
+<label><input type="radio" name="q7" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q7" value="6"> 6</label>
+<label><input type="radio" name="q7" value="5"> 5</label>
+<label><input type="radio" name="q7" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q7" value="3"> 3</label>
+<label><input type="radio" name="q7" value="2"> 2</label>
+<label><input type="radio" name="q7" value="1"> 1 まったくあてはまらない</label></div>
+
+<div class="question">
+<p>Q8. 大きな旅行に行く前には、家族の大部分の人や友人の多くに相談する。</p>
+<label><input type="radio" name="q8" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q8" value="6"> 6</label>
+<label><input type="radio" name="q8" value="5"> 5</label>
+<label><input type="radio" name="q8" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q8" value="3"> 3</label>
+<label><input type="radio" name="q8" value="2"> 2</label>
+<label><input type="radio" name="q8" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>Q9. 仲間の和を保つことは自分にとって大切なことである。</p>
+<label><input type="radio" name="q9" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q9" value="6"> 6</label>
+<label><input type="radio" name="q9" value="5"> 5</label>
+<label><input type="radio" name="q9" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q9" value="3"> 3</label>
+<label><input type="radio" name="q9" value="2"> 2</label>
+<label><input type="radio" name="q9" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>Q10. 多くの面で、他人とは違う独自性をもっていることが好きだ。</p>
+<label><input type="radio" name="q10" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q10" value="6"> 6</label>
+<label><input type="radio" name="q10" value="5"> 5</label>
+<label><input type="radio" name="q10" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q10" value="3"> 3</label>
+<label><input type="radio" name="q10" value="2"> 2</label>
+<label><input type="radio" name="q10" value="1"> 1 まったくあてはまらない</label></div>
+
+<div class="question">
+<p>Q11. 競争がなければ良い社会はできない。</p>
+<label><input type="radio" name="q11" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q11" value="6"> 6</label>
+<label><input type="radio" name="q11" value="5"> 5</label>
+<label><input type="radio" name="q11" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q11" value="3"> 3</label>
+<label><input type="radio" name="q11" value="2"> 2</label>
+<label><input type="radio" name="q11" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>Q12. 自分が好きなことでも、もし家族から反対されたらあきらめる。</p>
+<label><input type="radio" name="q12" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q12" value="6"> 6</label>
+<label><input type="radio" name="q12" value="5"> 5</label>
+<label><input type="radio" name="q12" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q12" value="3"> 3</label>
+<label><input type="radio" name="q12" value="2"> 2</label>
+<label><input type="radio" name="q12" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>Q13. ちょっとしたものをご近所と貸し借りするのが好きだ。</p>
+<label><input type="radio" name="q13" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q13" value="6"> 6</label>
+<label><input type="radio" name="q13" value="5"> 5</label>
+<label><input type="radio" name="q13" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q13" value="3"> 3</label>
+<label><input type="radio" name="q13" value="2"> 2</label>
+<label><input type="radio" name="q13" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>Q14. 自分の成功は大抵、自分の能力による。</p>
+<label><input type="radio" name="q14" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q14" value="6"> 6</label>
+<label><input type="radio" name="q14" value="5"> 5</label>
+<label><input type="radio" name="q14" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q14" value="3"> 3</label>
+<label><input type="radio" name="q14" value="2"> 2</label>
+<label><input type="radio" name="q14" value="1"> 1 まったくあてはまらない</label></div>
+
+<div class="question">
+<p>Q15. 他の人が自分よりうまくやると、イライラしたりピリピリしたりする。</p>
+<label><input type="radio" name="q15" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q15" value="6"> 6</label>
+<label><input type="radio" name="q15" value="5"> 5</label>
+<label><input type="radio" name="q15" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q15" value="3"> 3</label>
+<label><input type="radio" name="q15" value="2"> 2</label>
+<label><input type="radio" name="q15" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>Q16. 他人と協力すると気分がいい。</p>
+<label><input type="radio" name="q16" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q16" value="6"> 6</label>
+<label><input type="radio" name="q16" value="5"> 5</label>
+<label><input type="radio" name="q16" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q16" value="3"> 3</label>
+<label><input type="radio" name="q16" value="2"> 2</label>
+<label><input type="radio" name="q16" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>Q17. もし親が何か名誉な賞を受賞したら、子供はそのことを名誉に思うべきである。</p>
+<label><input type="radio" name="q17" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q17" value="6"> 6</label>
+<label><input type="radio" name="q17" value="5"> 5</label>
+<label><input type="radio" name="q17" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q17" value="3"> 3</label>
+<label><input type="radio" name="q17" value="2"> 2</label>
+<label><input type="radio" name="q17" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>Q18. 自分のプライバシーを保つのが好きだ。</p>
+<label><input type="radio" name="q18" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q18" value="6"> 6</label>
+<label><input type="radio" name="q18" value="5"> 5</label>
+<label><input type="radio" name="q18" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q18" value="3"> 3</label>
+<label><input type="radio" name="q18" value="2"> 2</label>
+<label><input type="radio" name="q18" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>Q19. 他人との競争があるところで仕事をするのは好きだ。</p>
+<label><input type="radio" name="q19" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q19" value="6"> 6</label>
+<label><input type="radio" name="q19" value="5"> 5</label>
+<label><input type="radio" name="q19" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q19" value="3"> 3</label>
+<label><input type="radio" name="q19" value="2"> 2</label>
+<label><input type="radio" name="q19" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>
+Q20. 自分の同僚が幸せなことは、自分にとって大切なことである。
+</p>
+
+<label><input type="radio" name="q20" value="7"> 7 非常によくあてはまる</label>
+<label><input type="radio" name="q20" value="6"> 6</label>
+<label><input type="radio" name="q20" value="5"> 5</label>
+<label><input type="radio" name="q20" value="4"> 4 どちらともいえない</label>
+<label><input type="radio" name="q20" value="3"> 3</label>
+<label><input type="radio" name="q20" value="2"> 2</label>
+<label><input type="radio" name="q20" value="1"> 1 まったくあてはまらない</label>
+</div>
+
+<div class="question">
+<p>年齢</p>
+
+<input
+type="number"
+id="age"
+min="0"
+max="120"
+style="width:100%;padding:10px;font-size:18px;"
+required>
+
+</div>
+
+<div class="question">
+<p>性別</p>
+
+<label>
+<input type="radio" name="gender" value="男性">
+男性
+</label>
+
+<label>
+<input type="radio" name="gender" value="女性">
+女性
+</label>
+
+<label>
+<input type="radio" name="gender" value="その他">
+その他
+</label>
+
+<label>
+<input type="radio" name="gender" value="回答しない">
+回答しない
+</label>
+
+</div>
+
+<button type="button" onclick="calculateProfile()">
+プロフィールを表示する
+</button>
+
+</form>
+
+</div>
+
+<script>
+
+function avg(arr){
+    return arr.reduce((a,b)=>a+b,0) / arr.length;
+}
+
+function getScore(name){
+
+    const selected =
+    document.querySelector(
+        'input[name="' + name + '"]:checked'
+    );
+
+    if(!selected){
+
+        alert("未回答の項目があります。");
+
+        throw new Error("missing answer");
+
+    }
+
+    return Number(selected.value);
+
+}
+
+function calculateProfile(){
+
+    const age =
+    document.getElementById("age").value;
+
+    const gender =
+    document.querySelector(
+        'input[name="gender"]:checked'
+    );
+
+    if(age === ""){
+        alert("年齢を入力してください。");
+        return;
+    }
+
+    if(!gender){
+        alert("性別を選択してください。");
+        return;
+    }
+
+    const HC = avg([
+        getScore("q2"),
+        getScore("q6"),
+        getScore("q9"),
+        getScore("q13"),
+        getScore("q16"),
+        getScore("q20")
+    ]);
+
+    const HI = avg([
+        getScore("q3"),
+        getScore("q7"),
+        getScore("q10"),
+        getScore("q14"),
+        getScore("q18")
+    ]);
+
+    const VC = avg([
+        getScore("q1"),
+        getScore("q5"),
+        getScore("q8"),
+        getScore("q12"),
+        getScore("q17")
+    ]);
+
+    const VI = avg([
+        getScore("q4"),
+        getScore("q11"),
+        getScore("q15"),
+        getScore("q19")
+    ]);
+
+    const payload = {
+
+        timestamp:
+        new Date().toLocaleString("ja-JP"),
+
+        age: age,
+
+        gender: gender.value,
+
+        q1:getScore("q1"),
+        q2:getScore("q2"),
+        q3:getScore("q3"),
+        q4:getScore("q4"),
+        q5:getScore("q5"),
+        q6:getScore("q6"),
+        q7:getScore("q7"),
+        q8:getScore("q8"),
+        q9:getScore("q9"),
+        q10:getScore("q10"),
+        q11:getScore("q11"),
+        q12:getScore("q12"),
+        q13:getScore("q13"),
+        q14:getScore("q14"),
+        q15:getScore("q15"),
+        q16:getScore("q16"),
+        q17:getScore("q17"),
+        q18:getScore("q18"),
+        q19:getScore("q19"),
+        q20:getScore("q20"),
+
+        HC: HC,
+        HI: HI,
+        VC: VC,
+        VI: VI
+
+    };
+
+
+fetch(
+"https://script.google.com/macros/s/AKfycbznNERHRpzyxWxZzGXw3pzKqzndxQNe3qgppFnvhcY3sL-MqSK9b2en_OW1KUoOZfJ0QQ/exec",
+{
+    method:"POST",
+    mode:"no-cors",
+    body:JSON.stringify(payload)
+})
+
+.then(() => {
+
+ localStorage.setItem(
+        "culturalProfile",
+        JSON.stringify({
+            HC: HC,
+            HI: HI,
+            VC: VC,
+            VI: VI,
+            age: age,
+            gender: gender.value
+        })
+    );
+
+    location.href = "result.html";
+
+})
+.catch(error => {
+
+    console.error(error);
+
+    localStorage.setItem(
+        "culturalProfile",
+        JSON.stringify({
+            HC: HC,
+            HI: HI,
+            VC: VC,
+            VI: VI,
+            age: age,
+            gender: gender.value
+        })
+    );
+
+    location.href = "result.html";
+
+});
+
+
+}
+
+</script>
+
+</body>
+</html>

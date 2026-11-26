@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>あなたのプロフィール</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+
+body{
+    font-family:"Yu Gothic","Meiryo",sans-serif;
+    background:#f5f7fa;
+    margin:0;
+    padding:15px;
+    color:#333;
+}
+
+.card{
+    background:white;
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+    border-radius:16px;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+h1{
+    text-align:center;
+}
+
+.subtitle{
+    text-align:center;
+    color:#777;
+    margin-bottom:15px;
+}
+
+.note{
+    text-align:center;
+    color:#666;
+    font-size:14px;
+    line-height:1.7;
+    margin-bottom:25px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:25px;
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#f3f3f3;
+}
+
+.comment{
+    margin-top:25px;
+    padding:20px;
+    background:#fafafa;
+    border-radius:10px;
+    line-height:1.8;
+}
+
+.source{
+    margin-top:20px;
+    font-size:12px;
+    color:#777;
+    line-height:1.6;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    font-size:18px;
+    margin-top:25px;
+    border:none;
+    border-radius:10px;
+    background:#1976d2;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1565c0;
+}
+
+canvas{
+    margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>
+垂直・水平的集団主義・個人主義テスト
+</h1>
+
+<div class="subtitle">
+あなたのプロフィール
+</div>
+
+<div class="note">
+※グラフおよび平均との差は、
+2026年度受講の回答学生129名の平均値
+（HC=4.63、HI=5.21、VC=4.51、VI=4.51）
+を基準として算出しています。
+</div>
+
+<canvas id="profileChart"></canvas>
+
+<table>
+
+<tr>
+<th>尺度</th>
+<th>得点</th>
+<th>平均との差</th>
+</tr>
+
+<tr>
+<td>HC</td>
+<td id="hc"></td>
+<td id="hcDiff"></td>
+</tr>
+
+<tr>
+<td>HI</td>
+<td id="hi"></td>
+<td id="hiDiff"></td>
+</tr>
+
+<tr>
+<td>VC</td>
+<td id="vc"></td>
+<td id="vcDiff"></td>
+</tr>
+
+<tr>
+<td>VI</td>
+<td id="vi"></td>
+<td id="viDiff"></td>
+</tr>
+
+</table>
+
+<div id="comment" class="comment"></div>
+
+<div class="source">
+出典：大橋（2005）報告値<br>
+HC=4.61、HI=4.48、VC=4.19、VI=4.01
+</div>
+
+
+<script>
+
+const data =
+JSON.parse(
+localStorage.getItem("culturalProfile")
+);
+
+if(!data){
+
+document.body.innerHTML =
+"<h2>回答データが見つかりません。index.htmlから回答してください。</h2>";
+
+throw new Error("data missing");
+
+}
+
+const HC = Number(data.HC);
+const HI = Number(data.HI);
+const VC = Number(data.VC);
+const VI = Number(data.VI);
+
+const dHC = HC - 4.63;
+const dHI = HI - 5.27;
+const dVC = VC - 4.51;
+const dVI = VI - 4.51;
+
+document.getElementById("hc").textContent =
+HC.toFixed(2);
+
+document.getElementById("hi").textContent =
+HI.toFixed(2);
+
+document.getElementById("vc").textContent =
+VC.toFixed(2);
+
+document.getElementById("vi").textContent =
+VI.toFixed(2);
+
+document.getElementById("hcDiff").textContent =
+(dHC>=0?"+":"") + dHC.toFixed(2);
+
+document.getElementById("hiDiff").textContent =
+(dHI>=0?"+":"") + dHI.toFixed(2);
+
+document.getElementById("vcDiff").textContent =
+(dVC>=0?"+":"") + dVC.toFixed(2);
+
+document.getElementById("viDiff").textContent =
+(dVI>=0?"+":"") + dVI.toFixed(2);
+
+new Chart(
+document.getElementById("profileChart"),
+{
+type:"bar",
+
+data:{
+labels:["HC","HI","VC","VI"],
+
+datasets:[{
+label:"大橋（2005）平均との差",
+
+data:[
+dHC,
+dHI,
+dVC,
+dVI
+],
+
+backgroundColor:[
+"#43A047",
+"#FB8C00",
+"#1E88E5",
+"#E53935"
+]
+}]
+},
+
+options:{
+responsive:true,
+
+plugins:{
+legend:{
+display:false
+}
+},
+
+scales:{
+y:{
+min:-2,
+max:2,
+
+title:{
+display:true,
+text:"大橋（2005）平均との差"
+}
+}
+}
+}
+}
+);
+
+let comment = "";
+
+if(dHC > 0.3){
+comment += "HC（水平的集団主義）は平均より高く、協力や調和を重視する傾向がみられます。<br><br>";
+}
+
+if(dHI > 0.3){
+comment += "HI（水平的個人主義）は平均より高く、自分らしさや独自性を重視する傾向がみられます。<br><br>";
+}
+
+if(dVC > 0.3){
+comment += "VC（垂直的集団主義）は平均より高く、所属集団や家族との結びつきを重視する傾向がみられます。<br><br>";
+}
+
+if(dVI > 0.3){
+comment += "VI（垂直的個人主義）は平均より高く、競争や達成を重視する傾向がみられます。<br><br>";
+}
+
+if(comment === ""){
+comment =
+"全体として平均的なプロフィールを示しています。";
+}
+
+document.getElementById("comment").innerHTML =
+comment;
+
+</script>
+
+</body>
+</html>
